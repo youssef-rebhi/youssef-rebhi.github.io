@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Rebhi;Youssef;;;
+FN:Youssef Rebhi
+TITLE:Pre-engineering student
+ORG:TEKUP University
+TEL;TYPE=CELL:+21654889981
+EMAIL;TYPE=INTERNET:reb7iyoussef@gmail.com
+ADR;TYPE=HOME:;;;Ariana;;;Tunisia
+URL:https://youssef-rebhi.github.io
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/youssef-rebhi-7936382b4
+URL;TYPE=GitHub:https://github.com/youssef-rebhi
+NOTE:Pre-engineering student at TEKUP (integrated preparatory cycle). QA and test automation internship. Focus: Linux and network security.
+END:VCARD
